@@ -251,6 +251,7 @@ This is an important first step in developing the Linux knowledge required for m
 - "TryHackMe – Linux Fundamentals Part 1" (https://tryhackme.com/room/linuxfundamentalspart1)
 - "Linux Manual Pages" (https://man7.org/linux/man-pages/)
 
-Author: [Your Name]
+Author: [Abdulaziz Usman]
+
 Platform: TryHackMe
 Repository: TryHackMe Linux Fundamentals Part 1
